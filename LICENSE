@@ -1,0 +1,57 @@
+MIT License
+
+Copyright (c) 2024 Sistema de Detección de Somnolencia
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+---
+
+IMPORTANTE: DESCARGO DE RESPONSABILIDAD
+
+Este sistema de detección de somnolencia es una herramienta de asistencia 
+diseñada para ayudar a detectar signos de fatiga en conductores. Sin embargo, 
+es importante entender las siguientes limitaciones:
+
+1. HERRAMIENTA DE ASISTENCIA: Este sistema NO reemplaza la responsabilidad 
+   del conductor de mantenerse alerta y descansar adecuadamente.
+
+2. NO ES INFALIBLE: El sistema puede tener falsos positivos o falsos negativos. 
+   No debe ser la única medida de seguridad.
+
+3. RESPONSABILIDAD DEL CONDUCTOR: El conductor sigue siendo completamente 
+   responsable de la seguridad vial y debe:
+   - Descansar adecuadamente antes de conducir
+   - Parar y descansar cuando se sienta fatigado
+   - No depender únicamente del sistema para detectar somnolencia
+
+4. MANTENIMIENTO: El sistema requiere mantenimiento regular y calibración 
+   para funcionar correctamente.
+
+5. CONDICIONES AMBIENTALES: El rendimiento puede verse afectado por 
+   condiciones de iluminación, clima, o interferencias.
+
+6. USO RESPONSABLE: Este software debe usarse como complemento a las 
+   buenas prácticas de conducción, no como sustituto.
+
+Los desarrolladores y contribuyentes de este proyecto no se hacen responsables 
+por accidentes, daños o lesiones que puedan ocurrir durante el uso de este 
+sistema. El uso de este software es bajo su propio riesgo.
+
+SIEMPRE CONDUZCA DE MANERA RESPONSABLE Y SEGURA.
+
